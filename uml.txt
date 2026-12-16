@@ -12,4 +12,5 @@ make -j$(nproc) ARCH=um
 
 ./linux rootfstype=hostfs rw init=/bin/sh
 
+./linux ubda=/dev/sdb root=/dev/ubda2 rw init=/bin/sh
 
