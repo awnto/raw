@@ -14,3 +14,6 @@ make -j$(nproc) ARCH=um
 
 ./linux ubda=/dev/sdb root=/dev/ubda2 rw init=/bin/sh
 
+./linux ubda=disk.img root=/dev/ubda2 rw init=/bin/sh
+
+
