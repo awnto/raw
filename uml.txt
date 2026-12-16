@@ -8,3 +8,8 @@ cd linux-6.12.6
 
 make defconfig ARCH=um
 make -j$(nproc) ARCH=um
+
+
+./linux rootfstype=hostfs rw init=/bin/sh
+
+
