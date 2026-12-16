@@ -1,0 +1,10 @@
+
+
+wget https://kernel.org
+tar -xf linux-6.12.6.tar.xz
+cd linux-6.12.6
+
+
+
+make defconfig ARCH=um
+make -j$(nproc) ARCH=um
